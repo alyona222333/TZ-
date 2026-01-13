@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТЗ — База Знань по Послугам</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin:0; padding:0; background:#f9fafb; color:#111827; }
+        .container { max-width:1000px; margin:30px auto; padding:25px; background:white; border-radius:12px; box-shadow:0 6px 24px rgba(0,0,0,0.1); }
+        header { background:#111827; color:white; padding:40px 30px; text-align:center; border-radius:12px 12px 0 0; }
+        h1, h2, h3 { color:#111827; }
+        section { margin:30px 0; padding:25px; border-left:5px solid #9f1239; background:#fffaf5; border-radius:8px; }
+        ul { padding-left:28px; }
+        .warning { color:#dc2626; font-weight:bold; }
+        table { width:100%; border-collapse:collapse; margin:20px 0; }
+        th, td { border:1px solid #d1d5db; padding:12px; text-align:left; }
+        th { background:#f3f4f6; }
+        .deadline { font-size:1.25em; color:#dc2626; font-weight:bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Технічне Завдання — База Знань по Послугам</h1>
+    Термін: <span class="deadline">3–5 календарних днів</span><br>
+    Для junior-розробника | Дата: 13 січня 2026</p>
+</header>
+
+<div class="container">
+
+<section id="overview">
+    <h2>Мета</h2>
+    <p>Створити простий веб-інструмент (можна локальна сторінка або на хостингу), де менеджер з продажів швидко знаходить опис будь-якої послуги, пакети, ключові переваги, FAQ та типові відповіді на питання клієнтів.</p>
+    <p><strong>Ключові:</strong> Менеджери відповідають клієнтам без затримок, не шукаючи по файлах/сайту/чатах. 
+</section>
+
+<section id="design">
+    <h2>Дизайн та UX (виконати точно)</h2>
+    <ul>
+        <li>Основний колір: чорний/темно-сірий #111827 (заголовки, бордери)</li>
+        <li>Акцентні кнопки: бордо #9f1239 (пошук, "Показати")</li>
+        <li>Акценти: орандж #f97316 (іконки, виділення)</li>
+        <li>Фон: білий #ffffff</li>
+        <li>Текст: темно-сірий #1f2937</li>
+        <li>Шрифт: Inter або Roboto (Google Fonts)</li>
+        <li>Пошук: велика стрічка зверху, миттєвий пошук (як Google)</li>
+        <li>Результат: картки або акордеон з розгортанням</li>
+        <li>Мобільний: 100% адаптивний, пошук зручний на телефоні</li>
+        <li>Анімації: легкий fade-in результатів</li>
+        <li>Стиль: чистий, мінімалістичний, професійний — як внутрішній інструмент для команди</li>
+    </ul>
+</section>
+
+<section id="languages">
+    <h2>Мови</h2>
+    <ul>
+        <li>Українська — основна</li>
+        <li>Англійська</li>
+        <li>Російська</li>
+    </ul>
+    <p>Перемикач у верхньому правому куті. Переклади — JSON-файли або простий об'єкт.</p>
+</section>
+
+<section id="scope">
+    <h2>Обсяг роботи (3–5 днів)</h2>
+
+    <table>
+        <thead>
+            <tr><th>Дні</th><th>Що зробити</th><th>Опис</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>1–2</td><td>Інтерфейс + пошук</td><td>Головна сторінка з пошуковою стрічкою, розділи (Фінанси / Маркетинг / IT / Навчання продажників)</td></tr>
+            <tr><td>2–3</td><td>Наповнення контенту</td><td>Вставити всі послуги з твого останнього повідомлення (без цін)</td></tr>
+            <tr><td>3–4</td><td>Пошук + фільтри</td><td>Пошук по ключовим словам (fuse.js або lunr.js), фільтр за напрямком</td></tr>
+            <tr><td>4–5</td><td>Мови + responsive + тести</td><td>Перемикач мов, мобільна версія, тестування</td></tr>
+        </tbody>
+    </table>
+
+    <p class="warning">Якщо контент великий — 5 днів; базовий — 3 дні. Можна почати з MVP (3 дні) і потім доопрацювати.</p>
+</section>
+
+<section id="tech">
+    <h2>Стек (вибір твій)</h2>
+    <ul>
+        <li>Frontend: Vanilla JS або React/Vue (для простоти — Vanilla + fuse.js)</li>
+        <li>Пошук: fuse.js або lunr.js</li>
+        <li>Контент: JSON-файл або окремі Markdown-файли</li>
+        <li>Deploy: GitHub Pages </li>
+    </ul>
+</section>
+
+<section id="content">
+    <h2>Контент бази знань (вставити в JSON)</h2>
+    <p>Повний список послуг. Структура: { "title": "...", "description": "...", "category": "Фінанси/Маркетинг/IT" }</p>
+    <ul>
+        <li><strong>Фінанси</strong>
+            <ul>
+                <li>Professional business plan development according to international UNIDO and EBRD standards
+                    <ul>
+                        <li>Basic Package UNIDO Standard (optimized): Executive project summary, Structured business concept description, Market opportunity analysis, Strategic SWOT analysis, Operational production plan, Organizational management structure, Investment strategy, Financial modeling, Economic efficiency assessment.</li>
+                        <li>Recommended Extended Package UNIDO, EBRD Standard (complete): Detailed executive summary, Comprehensive business model description, In-depth market analysis, Competitive analysis and positioning, Multi-factor SWOT analysis, Marketing strategy and promotion plan, Detailed production and technology plan, Complete organizational structure with HR plan, Investment plan with calendar schedule, Comprehensive financial planning.</li>
+                        <li>Premium Package UNIDO, EBRD Standard (expert level): Strategic executive summary, Comprehensive business ecosystem description, Expert market potential assessment, Strategic competitive analysis, Integrated marketing strategy, Optimized production and logistics plan, Organizational design with job descriptions, Investment plan with Gantt chart, Complete financial modeling with forecasts, Risk analysis and project sensitivity.</li>
+                    </ul>
+                </li>
+                <li>Additional Services: Market Analysis, Marketing Research, Financial Analysis, Strategic Planning, Export Support, Investment Support, Grant Support, Digital Analytics, Research Services (всі описи з твого повідомлення).</li>
+            </ul>
+        </li>
+        <li><strong>Маркетинг</strong> — весь список: Digital Marketing, PPC, Link Building, eCommerce Marketing, SEO, Social Media Marketing, Media Production, Online Marketplace Marketing, CRO, Social Media Advertising, Web Design & Development, Content Marketing, Reputation Management, Review Generation, Digital intelligence, Mobile app marketing, Consulting, Marketing strategy, Marketing Research, Sales department optimization, AI Search Optimization, Omnichannel Services, Email Marketing Services, AI & Automation, Influencer Marketing, Sales Enablement, Local Reputation Management, Website gamification.</li>
+        <li><strong>IT</strong> — послуги по регіонах (Україна, ЄС, США) — описи.</li>
+        <li><strong>Навчання продажників</strong> — додати базові тренінги: техніки продажу, робота з запереченнями, лідогенерація, upsell тощо.</li>
+    </ul>
+</section>
+
+<section id="deliverables">
+    <h2>Що здаємо</h2>
+    <ul>
+        <li>Посилання на робочий інструмент</li>
+        <li>Git-репозиторій</li>
+        <li>README: як запустити локально, як додавати нові послуги</li>
+    </ul>
+</section>
+
+</div>
+
+</body>
+</html>
